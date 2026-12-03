@@ -12,3 +12,4 @@ Rakefile    text eol=lf
 *.sass      text eol=lf
 *.scss      text eol=lf
 *.yml       text eol=lf
+/assets/**/* -diff
